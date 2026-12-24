@@ -1,0 +1,55 @@
+.passenger-card {
+  margin-bottom: 15px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px #ddd;
+}
+
+.card-body {
+  padding: 15px 20px;
+}
+
+.card-body h4 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.card-body p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.card-footer {
+  padding: 8px 12px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #ddd;
+}
+
+.edit-btn,
+.remove-btn {
+  padding: 7px 18px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+}
+
+.edit-btn {
+  background: #673ab7;
+}
+
+.remove-btn {
+  background: #f44336;
+}
+.status-dot {
+    display: inline-block;
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    background-color: red;
+    margin-right: 7px;
+}
+
+.status-dot.checked {
+    background-color: green;
+}
